@@ -1,0 +1,74 @@
+🚊 BUILD APK AUTOMATICALLY WITH GITHUB
+======================================
+
+This is the EASIEST way to get your APK built!
+No need to install Flutter, Java, or Android SDK locally!
+
+⚡ JUST 4 SIMPLE STEPS:
+
+1. Create GitHub Account
+   - Go to https://github.com
+   - Sign up (free!)
+
+2. Create a New Repository
+   - Click "+" → New repository
+   - Name it: "transit-calendar"
+   - Set to Public
+   - Click "Create repository"
+
+3. Upload This Project
+   - You'll see instructions on GitHub
+   - OPTION A - Using GitHub Web:
+     * Copy-paste the project files into the web interface
+   
+   OPTION B - Using Command Line (faster):
+     git clone https://github.com/YOUR_USERNAME/transit-calendar.git
+     cd transit-calendar
+     # Copy all files from transit_calendar folder here
+     git add .
+     git commit -m "Initial commit"
+     git push origin main
+
+4. Let GitHub Build It! 🎉
+   - Go to your GitHub repo
+   - Click "Actions" tab
+   - Watch it build automatically!
+   - Once done, click the latest workflow
+   - Scroll down to "Artifacts"
+   - Download "app-release.apk"
+
+✅ DONE! You have your APK! Install it on your Android phone.
+
+
+WHY THIS IS BETTER:
+✓ No software to install
+✓ Automatic builds every time you update code
+✓ Free hosting on GitHub
+✓ Takes 5-10 minutes to build
+✓ Download APK directly
+
+
+ALTERNATIVE: Build Locally
+==========================
+If you prefer building on your computer:
+
+1. Install Flutter:
+   https://flutter.dev/docs/get-started/install
+
+2. In terminal/command prompt:
+   flutter pub get
+   flutter build apk --release
+
+3. APK location:
+   build/app/outputs/apk/release/app-release.apk
+
+
+WHICH METHOD TO USE?
+====================
+- GitHub Actions = No setup, automatic ← RECOMMENDED
+- Local build = Full control, need to install tools
+
+
+QUESTIONS?
+==========
+Read: BUILD_INSTRUCTIONS.md for more details

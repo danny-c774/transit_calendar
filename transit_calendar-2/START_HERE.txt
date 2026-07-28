@@ -1,0 +1,76 @@
+🚊 TRANSIT CALENDAR - SETUP (3 STEPS)
+=====================================
+
+STEP 1: Install Flutter (One-time only)
+---------------------------------------
+Visit: https://flutter.dev/docs/get-started/install
+Download and install Flutter SDK for your OS
+
+Verify it worked:
+  flutter doctor
+
+
+STEP 2: Prepare the project
+---------------------------
+Open terminal/command prompt in this folder and run:
+  flutter pub get
+
+(This downloads all dependencies - takes ~1-2 minutes)
+
+
+STEP 3: Build the APK
+---------------------
+Still in terminal, run:
+  flutter build apk --release
+
+Done! Your APK will be created at:
+  build/app/outputs/apk/release/app-release.apk
+
+You can now:
+- Transfer the APK to your Android phone
+- Or upload to Google Play Store
+- Or share with friends!
+
+
+⚡ QUICK COMMANDS SUMMARY
+=========================
+flutter pub get                  # Get dependencies
+flutter build apk --release      # Build APK
+
+
+🎨 APP FEATURES
+===============
+✓ 4 Beautiful Themes (Transit Blue, Subway Dark, Rail Elegant, Bus Green)
+✓ Dark Mode Support
+✓ Calendar View with Events
+✓ Train/Bus/Tram Support
+✓ Favorites System
+✓ Full Event Management
+✓ No Internet Required
+
+
+📁 PROJECT FILES
+================
+lib/              - All app code
+android/          - Android configuration
+pubspec.yaml      - Flutter dependencies
+
+README.md               - Full feature guide
+QUICK_START.md          - Detailed setup
+BUILD_INSTRUCTIONS.md   - Troubleshooting help
+PROJECT_SUMMARY.md      - Technical overview
+
+
+❓ ISSUES?
+==========
+Read: BUILD_INSTRUCTIONS.md for troubleshooting
+
+Most common fix:
+  flutter clean
+  flutter pub get
+  flutter build apk --release
+
+
+🚀 YOU'RE READY!
+================
+Follow the 3 steps above and you'll have your APK!
